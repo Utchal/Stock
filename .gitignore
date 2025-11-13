@@ -1,0 +1,16 @@
+# Python / virtualenv
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Colab / outputs / data caches
+data/outputs_v1_1/
+data/prices_cleaned.csv
+*.zip
+
+# IDE/editor
+.vscode/
+.idea/
