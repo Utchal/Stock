@@ -1,5 +1,7 @@
+yfinance==0.2.66
 pandas==2.2.2
 numpy==2.0.2
-yfinance==0.2.66
 plotly==5.24.1
-pyyaml==6.0
+PyYAML==6.0
+requests==2.31.0
+python-dateutil==2.8.2
